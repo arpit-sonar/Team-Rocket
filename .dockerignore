@@ -1,0 +1,13 @@
+.env
+.git
+logs
+inputs
+baseline-results
+test-run-logs
+sample-trajectories
+**/__pycache__
+**/*.pyc
+*.pdf
+*.zip
+.venv
+.pytest_cache

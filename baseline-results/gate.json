@@ -1,0 +1,79 @@
+{
+  "seed": 7,
+  "passed": true,
+  "gate_seconds": 0.54,
+  "tasks": [
+    {
+      "task": "easy_basics",
+      "difficulty": "easy",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 5,
+      "bad_invoices": 2,
+      "oracle_flags": [],
+      "seconds": 0.05
+    },
+    {
+      "task": "easy_po_checks",
+      "difficulty": "easy",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 5,
+      "bad_invoices": 2,
+      "oracle_flags": [],
+      "seconds": 0.047
+    },
+    {
+      "task": "medium_three_way",
+      "difficulty": "medium",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 10,
+      "bad_invoices": 4,
+      "oracle_flags": [],
+      "seconds": 0.086
+    },
+    {
+      "task": "medium_vendor_po",
+      "difficulty": "medium",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 10,
+      "bad_invoices": 4,
+      "oracle_flags": [],
+      "seconds": 0.09
+    },
+    {
+      "task": "hard_fraud",
+      "difficulty": "hard",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 15,
+      "bad_invoices": 6,
+      "oracle_flags": [],
+      "seconds": 0.127
+    },
+    {
+      "task": "hard_mixed",
+      "difficulty": "hard",
+      "oracle": 1.0,
+      "noop": 0.0,
+      "oracle_ok": true,
+      "noop_ok": true,
+      "invoices": 15,
+      "bad_invoices": 6,
+      "oracle_flags": [],
+      "seconds": 0.143
+    }
+  ]
+}

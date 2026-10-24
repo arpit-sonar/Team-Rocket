@@ -1,0 +1,121 @@
+{
+  "runs": [
+    {
+      "file": "easy_basics_seed7_episode.jsonl",
+      "run_id": "20261024-212913-550",
+      "model": "gpt-6-luna",
+      "task": "easy_basics",
+      "seed": 7,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 9,
+      "elapsed_s": 38.6,
+      "total_tokens": 58425
+    },
+    {
+      "file": "easy_basics_seed1_episode.jsonl",
+      "run_id": "20261024-213005-404",
+      "model": "gpt-6-luna",
+      "task": "easy_basics",
+      "seed": 1,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 8,
+      "elapsed_s": 31.9,
+      "total_tokens": 47644
+    },
+    {
+      "file": "easy_basics_seed2_episode.jsonl",
+      "run_id": "20261024-213039-484",
+      "model": "gpt-6-luna",
+      "task": "easy_basics",
+      "seed": 2,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 9,
+      "elapsed_s": 33.5,
+      "total_tokens": 63897
+    },
+    {
+      "file": "easy_po_checks_seed7_episode.jsonl",
+      "run_id": "20261024-213115-141",
+      "model": "gpt-6-luna",
+      "task": "easy_po_checks",
+      "seed": 7,
+      "termination": "failure",
+      "reward_total": 0.65,
+      "process_score": 1.0,
+      "steps": 10,
+      "elapsed_s": 37.6,
+      "total_tokens": 61687
+    },
+    {
+      "file": "medium_three_way_seed7_episode.jsonl",
+      "run_id": "20261024-213154-931",
+      "model": "gpt-6-luna",
+      "task": "medium_three_way",
+      "seed": 7,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 10,
+      "elapsed_s": 43.8,
+      "total_tokens": 91277
+    },
+    {
+      "file": "medium_vendor_po_seed7_episode.jsonl",
+      "run_id": "20261024-213240-929",
+      "model": "gpt-6-luna",
+      "task": "medium_vendor_po",
+      "seed": 7,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 12,
+      "elapsed_s": 60.8,
+      "total_tokens": 125484
+    },
+    {
+      "file": "hard_fraud_seed7_episode.jsonl",
+      "run_id": "20261024-213343-982",
+      "model": "gpt-6-luna",
+      "task": "hard_fraud",
+      "seed": 7,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 30,
+      "elapsed_s": 186.5,
+      "total_tokens": 549582
+    },
+    {
+      "file": "hard_mixed_seed7_episode.jsonl",
+      "run_id": "20261024-213652-805",
+      "model": "gpt-6-luna",
+      "task": "hard_mixed",
+      "seed": 7,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 19,
+      "elapsed_s": 109.9,
+      "total_tokens": 289060
+    },
+    {
+      "file": "easy_po_checks_seed1_episode.jsonl",
+      "run_id": "20261024-213926-664",
+      "model": "gpt-6-luna",
+      "task": "easy_po_checks",
+      "seed": 1,
+      "termination": "success",
+      "reward_total": 1.0,
+      "process_score": 1.0,
+      "steps": 9,
+      "elapsed_s": 36.0,
+      "total_tokens": 57971
+    }
+  ]
+}

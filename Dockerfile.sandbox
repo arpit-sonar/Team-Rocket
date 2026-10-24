@@ -1,0 +1,14 @@
+FROM python:3.12-slim
+
+RUN useradd --create-home --uid 1000 sandbox
+
+COPY sandbox/server.py /opt/sandbox/server.py
+COPY harness/erp.py /opt/sandbox/erp.py
+
+USER sandbox
+WORKDIR /opt/sandbox
+ENV PYTHONUNBUFFERED=1 \
+    PYTHONDONTWRITEBYTECODE=1
+
+EXPOSE 8000
+CMD ["python", "/opt/sandbox/server.py"]
